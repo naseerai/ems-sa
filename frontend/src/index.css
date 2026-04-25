@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary-orange: #EA580C;
+    --primary-hover: #C2410C;
+    --primary-light: #FFF7ED;
+    --bg: #FAFAF9;
+    --surface: #FFFFFF;
+    --text: #1C1917;
+    --muted: #78716C;
+    --border: #E7E5E4;
+}
+
+body {
+    margin: 0;
+    font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Chivo', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+code {
+    font-family: ui-monospace, Menlo, monospace;
+}
+
+@layer base {
+    :root {
+        --background: 48 10% 98%;
+        --foreground: 24 10% 10%;
+        --card: 0 0% 100%;
+        --card-foreground: 24 10% 10%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 24 10% 10%;
+        --primary: 20 90% 48%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 60 5% 96%;
+        --secondary-foreground: 24 10% 10%;
+        --muted: 60 5% 96%;
+        --muted-foreground: 25 5% 45%;
+        --accent: 60 5% 96%;
+        --accent-foreground: 24 10% 10%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 20 6% 90%;
+        --input: 20 6% 90%;
+        --ring: 20 90% 48%;
+        --radius: 0rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+    body { @apply bg-background text-foreground; }
+}
+
+/* Corporate SaaS helpers */
+.eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.rule-text {
+    font-family: 'Chivo', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+}
+
+.grid-lines {
+    background-image:
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.klein-btn {
+    background: var(--primary-orange);
+    color: #fff;
+    transition: background-color 0.15s ease;
+}
+.klein-btn:hover { background: var(--primary-hover); }
+
+.status-dot {
+    width: 8px; height: 8px; display: inline-block; margin-right: 6px;
+}

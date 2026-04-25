@@ -1,0 +1,72 @@
+{
+  "project_name": "Employee Management System (EMS)",
+  "theme": "Light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "vibe": "Objective, rigid, functional, high-authority",
+  "colors": {
+    "primary": "#002FA7",
+    "primary_hover": "#00227A",
+    "background": "#F4F4F5",
+    "surface": "#FFFFFF",
+    "text_main": "#09090B",
+    "text_muted": "#71717A",
+    "border": "#E4E4E7",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "destructive": "#EF4444"
+  },
+  "typography": {
+    "headings": "Chivo",
+    "body": "IBM Plex Sans",
+    "rules": {
+      "h1": "text-4xl tracking-tight font-black",
+      "h2": "text-2xl tracking-tight font-bold",
+      "h3": "text-xl tracking-tight font-bold",
+      "body": "text-sm leading-relaxed",
+      "labels": "text-xs tracking-[0.2em] uppercase font-semibold text-zinc-500"
+    }
+  },
+  "spacing": {
+    "container_padding": "p-6 md:p-8",
+    "gap_tight": "gap-4",
+    "gap_loose": "gap-8"
+  },
+  "surfaces": {
+    "cards": "bg-white border border-zinc-200 rounded-none shadow-sm hover:shadow-md transition-shadow duration-200",
+    "header": "bg-white border-b border-zinc-200 sticky top-0 z-50",
+    "sidebar": "bg-zinc-950 text-zinc-50 border-r border-zinc-900"
+  },
+  "components": {
+    "buttons": "rounded-none font-bold uppercase tracking-wider text-xs px-6 py-3 transition-colors",
+    "inputs": "rounded-none border-zinc-300 focus:border-primary focus:ring-1 focus:ring-primary shadow-none",
+    "tables": "border-collapse w-full text-sm",
+    "badges": "rounded-none px-2.5 py-0.5 text-xs font-bold uppercase tracking-widest border"
+  },
+  "layout_strategy": "Control Room Grid (Mode B): Tight gaps, full utilization of space, sharp edges. Sidebar layout for dashboard.",
+  "images": {
+    "login_background": {
+      "url": "https://images.pexels.com/photos/12954769/pexels-photo-12954769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Minimalist office desk layout. Use for the right side of the split login screen with a 20% dark overlay."
+    },
+    "employee_portraits": [
+      "https://images.unsplash.com/photo-1758518727592-706e80ebc354?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBlbXBsb3llZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzAyMzQ3OHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1752952952773-80378cefc23d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBlbXBsb3llZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzAyMzQ3OHww&ixlib=rb-4.1.0&q=85",
+      "https://images.pexels.com/photos/7109090/pexels-photo-7109090.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "style": "Use regular or bold weight for crisp technical feel."
+  },
+  "instructions_to_main_agent": [
+    "Use strictly Light Theme. Implement Swiss & High-Contrast archetype.",
+    "Typography: Use Chivo for headings and IBM Plex Sans for body text.",
+    "Colors: UI must be 95% monochrome (zinc-950, zinc-500, white, zinc-100) with International Klein Blue (#002FA7) strictly for primary call-to-actions. Use Emerald/Red only for Approve/Reject or Status badges.",
+    "Grid: Implement dense 'Control Room' grids (grid-cols-1 md:grid-cols-3 lg:grid-cols-4) with gap-4 or gap-6. Avoid excessive empty space in data views.",
+    "Cards/Components: Use sharp corners (`rounded-none`). Flat backgrounds with 1px border. Avoid soft shadows.",
+    "Tables: Use Shadcn tables with tight padding, sharp borders, and subtle row hover states. Data should be extremely readable.",
+    "Forms: Inputs and Selects must be sharp, with clear focus states (ring-primary). Use labels above inputs.",
+    "Interactive Elements: Add `data-testid` attributes to all interactive elements for robust automated testing.",
+    "Dashboard View: Differentiate Admin and Employee views. Admins see stats, approval queues, and employee management. Employees see their attendance clock, own reimbursements, and payslips."
+  ]
+}
